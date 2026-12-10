@@ -1,0 +1,7 @@
+*.mp4
+__pycache__/
+*.pyc
+log_ocupacao.csv
+relatorio_mensal.xlsx
+spots.json
+!exemplo/*
